@@ -740,6 +740,7 @@ class GameRenderer(seed: Int) : GLSurfaceView.Renderer, CreatureHost {
     }
 
     /** Switch between survival and creative mode. */
+    @JvmName("applyCreativeMode")
     fun setCreative(c: Boolean) {
         creative = c
         shownHealth = -1
